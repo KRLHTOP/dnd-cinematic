@@ -5,11 +5,11 @@
   "manifest_version": 1,
   "author": "Dungeon Master",
   "description": "Dark Fantasy synchronized cinematic player",
-  "icon": "https://krlhtop.github.io/dnd-cinematic/favicon.svg",
+  "icon": "/icon.svg",
   "homepage_url": "https://owlbear.rodeo",
   "action": {
     "title": "DND Cinematic",
-    "icon": "https://krlhtop.github.io/dnd-cinematic/favicon.svg",
-    "popover": "https://krlhtop.github.io/dnd-cinematic/"
+    "icon": "/icon.svg",
+    "popover": "/"
   }
 }
