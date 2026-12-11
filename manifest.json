@@ -1,15 +1,15 @@
 
 {
   "name": "DND Cinematic",
-  "version": "1.0.0",
+  "version": "1.4.0",
   "manifest_version": 1,
   "author": "Dungeon Master",
-  "description": "Dark Fantasy synchronized cinematic player",
-  "icon": "/icon.svg",
+  "description": "Dark Fantasy synchronized cinematic player with Google Drive support and Token Trigger",
+  "icon": "https://krlhtop.github.io/dnd-cinematic/favicon.svg",
   "homepage_url": "https://owlbear.rodeo",
   "action": {
     "title": "DND Cinematic",
-    "icon": "/icon.svg",
-    "popover": "/"
+    "icon": "https://krlhtop.github.io/dnd-cinematic/favicon.svg",
+    "popover": "https://krlhtop.github.io/dnd-cinematic/"
   }
 }
